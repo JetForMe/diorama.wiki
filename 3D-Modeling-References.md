@@ -20,8 +20,8 @@ Not sure if it's better to just make 4 or 5 figures in different poses, or to ma
 
 I'm looking to have:
 
-• Archers aiming up at the dragon
-• Guys running away
-• Guys fallen over/burning (no need to model burning)
-• Horses panicking, maybe rearing up
-• Horses running away
+* Archers aiming up at the dragon
+* Guys running away
+* Guys fallen over/burning (no need to model burning)
+* Horses panicking, maybe rearing up
+* Horses running away
