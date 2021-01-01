@@ -2,15 +2,15 @@ I need little 3D figures to add to my diorama. HO-scale figures are a bit too bi
 
 The diorama is a reproduction of this scene from Game of Thrones:
 
-![](https://i.imgur.com/RMRIEFU.jpg)
+[![](https://i.imgur.com/RMRIEFU.jpg)](https://i.imgur.com/RMRIEFU.jpg)
 
 Look how small Danaerys looks riding the dragon:
 
-![](https://i.imgur.com/VWtIu2q.jpg)
+[![](https://i.imgur.com/VWtIu2q.jpg)](https://i.imgur.com/VWtIu2q.jpg)
 
 The diorama currently looks like this:
 
-![](https://i.imgur.com/u2olRPF.jpg)
+[![](https://i.imgur.com/u2olRPF.jpg)](https://i.imgur.com/u2olRPF.jpg)
 
 That little guy is HO scale, and is about 18 mm tall (to his head, not the weapon). I think they need to be more like 12 mm tall, so you can see most detail would be lost. You can see what Danaerys looks like above.
 
