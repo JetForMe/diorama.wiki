@@ -14,14 +14,14 @@ The diorama currently looks like this:
 
 That little guy is HO scale, and is about 18 mm tall (to his head, not the weapon). I think they need to be more like 12 mm tall, so you can see most detail would be lost. You can see what Danaerys looks like above.
 
-I also couldn't find any ready-made soldiers shooting arrows up into the sky, or running away. Or panicking horses.
+I also couldn’ find any ready-made soldiers shooting arrows up into the sky, or running away. Or panicking horses.
 
-Not sure if it's better to just make 4 or 5 figures in different poses, or to make one that's rigged so I can pose him in multiple ways, maybe with a couple of optional accessories I can turn on or off. I only have Blender, though, so hopefully you can make the files such that I can use them in Blender.
+Not sure if it’s better to just make 4 or 5 figures in different poses, or to make one that's rigged so I can pose him in multiple ways, maybe with a couple of optional accessories I can turn on or off. I only have Blender, though, so hopefully you can make the files such that I can use them in Blender.
 
-I'm looking to have:
+I’m looking to have:
 
-* Archers aiming up at the dragon
-* Guys running away
-* Guys fallen over/burning (no need to model burning)
-* Horses panicking, maybe rearing up
-* Horses running away
+	* Archers aiming up at the dragon
+	* Guys running away
+	* Guys fallen over/burning (no need to model burning)
+	* Horses panicking, maybe rearing up
+	* Horses running away
