@@ -24,4 +24,4 @@ I’m looking to have:
 * Guys running away
 * Guys fallen over/burning (no need to model burning)
 * Horses panicking, maybe rearing up
-* Horses running away
+* Horses running away
